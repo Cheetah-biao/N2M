@@ -1,0 +1,15 @@
+# N2M default 2D training configuration
+axes: YX
+n_channel_in: 1
+n_channel_out: 1
+unet_kern_size: 3
+train_batch_size: 8
+train_epochs: 10
+train_steps_per_epoch: 400
+patch_size: [64, 64]
+n_patches_per_image: 100
+scale: 2
+n_pairs: 10
+target_mode: mean
+validation_split: 0.05
+inference_passes: 2

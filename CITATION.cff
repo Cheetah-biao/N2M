@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use N2M in your research, please cite it as below."
+title: "N2M -- Neighbor2Mean Self-Supervised Denoising for Fluorescence Microscopy"
+version: 0.1.0
+date-released: 2026-05-29
+license: BSD-3-Clause
+authors:
+  - family-names: N2M contributors
+references:
+  - type: software
+    title: "CSBDeep -- Content-aware image restoration"
+    url: "https://github.com/CSBDeep/CSBDeep"

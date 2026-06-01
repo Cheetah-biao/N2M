@@ -1,0 +1,53 @@
+# Test data and outputs
+test_data/
+test_data_*/
+demo_data_*/
+outputs/
+n2m_outputs*/
+smoke_*/
+sub_*/
+gt_sub_/
+
+# Model weights and training artifacts
+*.h5
+*.hdf5
+*.pb
+*.ckpt
+*.index
+*.data-00000-of-00001
+checkpoint
+saved_model/
+
+# Data files
+*.tiff
+*.tif
+*.npz
+*.npy
+
+# Python cache and build artifacts
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Manuscript and document files
+*.docx
+*.pdf
+*.odt
+
+# Task records
+tasks/
+
+# OS files
+.DS_Store
+Thumbs.db

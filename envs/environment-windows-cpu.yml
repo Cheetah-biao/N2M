@@ -1,0 +1,15 @@
+name: n2m
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - tensorflow==2.10.*
+    - csbdeep>=0.8,<0.9
+    - numpy>=1.23,<1.24
+    - scipy>=1.10,<1.12
+    - scikit-image>=0.20,<0.22
+    - tifffile
+    - imageio
+    - pyyaml

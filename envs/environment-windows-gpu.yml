@@ -1,0 +1,18 @@
+name: n2m-gpu
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - cudatoolkit=11.2.*
+  - cudnn=8.1.*
+  - pip
+  - pip:
+    - tensorflow==2.10.*
+    - csbdeep>=0.8,<0.9
+    - numpy>=1.23,<1.24
+    - scipy>=1.10,<1.12
+    - scikit-image>=0.20,<0.22
+    - tifffile
+    - imageio
+    - pyyaml
